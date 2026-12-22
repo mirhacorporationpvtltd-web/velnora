@@ -1,0 +1,193 @@
+
+@import "tailwindcss";
+
+/* ==========================================
+   VELNORA CORPORATION
+   Premium Global Design System
+========================================== */
+
+:root {
+  --background: #f6f3ed;
+  --foreground: #17231f;
+
+  --navy: #14251f;
+  --navy-deep: #101d19;
+  --gold: #d5bc8d;
+  --gold-dark: #9c8050;
+  --ivory: #f6f3ed;
+  --stone: #ebe7dd;
+
+  --muted: #68736b;
+  --border: #ded9ce;
+
+  --font-editorial: Georgia, "Times New Roman", serif;
+  --font-interface: Arial, Helvetica, sans-serif;
+
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Universal reset */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-interface);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Typography */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-editorial);
+  font-weight: 400;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Images */
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Selection */
+
+::selection {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+/* Keyboard accessibility */
+
+:focus-visible {
+  outline: 2px solid var(--gold-dark);
+  outline-offset: 4px;
+}
+
+/* Premium scrollbar */
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ivory);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b9a47d;
+  border: 2px solid var(--ivory);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-dark);
+}
+
+/* Navigation */
+
+header {
+  transition:
+    background-color 250ms ease,
+    border-color 250ms ease;
+}
+
+/* Buttons and interactive elements */
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:not([href]) {
+  cursor: default;
+}
+
+/* Editorial presentation */
+
+article {
+  transition:
+    transform 300ms ease,
+    box-shadow 300ms ease,
+    border-color 300ms ease;
+}
+
+article:hover {
+  border-color: #c5b28e;
+  box-shadow: 0 18px 45px rgba(20, 37, 31, 0.07);
+}
+
+article > div:first-child {
+  transition: transform 350ms ease;
+}
+
+article:hover > div:first-child {
+  transform: translateY(-4px);
+}
+
+/* Smooth reduced-motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* Mobile refinements */
+
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+  }
+
+  html {
+    scroll-padding-top: 75px;
+  }
+}
