@@ -82,39 +82,4 @@ export default function CheckoutPage() {
                   onChange={(e) => setAgreed(e.target.checked)} />
                 <span>
                   I agree: I am buying these book PDFs (TAQAT + THE PRINCE) from
-                  Velnora for Rs. 400 of my own free will.
-                  <br />
-                  Main apni marzi se Velnora se ye book PDFs Rs. 400 mein khareed raha/rahi hoon.
-                </span>
-              </label>
-
-              {agreed && (
-                <>
-                  <div className="mt-6 rounded-lg bg-green-700 p-6 text-center text-white">
-                    <p className="text-2xl font-bold">SEND MONEY</p>
-                    <p className="mt-2 text-sm">Rs. 400</p>
-                    <p className="mt-3 text-3xl font-bold tracking-wider">{number}</p>
-                    <button type="button" onClick={copyNumber}
-                      className="mt-4 rounded border border-white px-6 py-2 text-sm text-white">
-                      {copied ? 'Copied ✓' : 'Copy Number'}
-                    </button>
-                  </div>
-                  <input className={input} placeholder="Transaction ID"
-                    value={txnId} onChange={(e) => setTxnId(e.target.value)} />
-                  <button
-                    className="mt-6 w-full rounded-lg bg-green-700 px-8 py-4 text-sm font-bold uppercase text-white"
-                    onClick={placeOrder}
-                  >
-                    Submit Order
-                  </button>
-                </>
-              )}
-            </>
-          )}
-
-          <p className="mt-6 text-sm text-[#9c8050]">{message}</p>
-        </div>
-      </div>
-    </main>
-  );
-}
+                  Velnora for Rs. 400 of my own free will. No refunds after approval.
