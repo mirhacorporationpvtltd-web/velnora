@@ -4,8 +4,8 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { createClient } from '../../lib/supabase';
 
-const JAZZCASH_NUMBER = '03199325791';
-const EASYPAISA_NUMBER = '03199325791';
+const JAZZCASH_NUMBER = '03151957421';
+const EASYPAISA_NUMBER = '03151957421';
 
 export default function CheckoutPage() {
   const [signedIn, setSignedIn] = useState(false);
