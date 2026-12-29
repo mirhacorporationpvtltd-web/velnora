@@ -33,7 +33,7 @@ export default function AccountPage() {
   async function signUp() {
     setMessage('Please wait...');
     const { error } = await createClient().auth.signUp({ email, password });
-    setMessage(error ? error.message : 'Check your email to confirm your account.');
+    setMessage(error ? error.message : '');
   }
 
   async function signIn() {
