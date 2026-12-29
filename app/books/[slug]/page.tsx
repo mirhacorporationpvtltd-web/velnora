@@ -54,6 +54,7 @@ async function BookDetails({ params }: { params: Promise<{ slug: string }> }) {
         <p className="mt-2 font-serif text-3xl text-[#9c8050]">Rs. 400</p>
         <Link
           href="/cart"
+style={{ color: '#ffffff' }}
           className="mt-6 inline-block bg-[#14251f] px-7 py-4 text-[10px] uppercase tracking-[0.2em] text-white"
         >
           View Bundle in Cart

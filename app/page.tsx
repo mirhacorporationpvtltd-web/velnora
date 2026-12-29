@@ -279,7 +279,6 @@ export default function Home() {
           </div>
           <div className="text-xs leading-7 text-[#aeb6ac]">
             <p>Digital Publishing & Literature</p>
-            <p>Contact: Contact details coming soon</p>
           </div>
         </div>
         <div className="mx-auto mt-12 max-w-7xl border-t border-[#ffffff]/10 pt-6 text-[9px] tracking-[0.12em] text-[#aeb6ac]">

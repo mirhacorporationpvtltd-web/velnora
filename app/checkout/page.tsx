@@ -90,17 +90,19 @@ export default function CheckoutPage() {
 
               {agreed && (
                 <>
-                  <p className="mt-6 text-sm">
-                    Send Rs. 400 to <strong>{number}</strong>
+                  <div className="mt-6 rounded-lg bg-green-700 p-6 text-center text-white">
+                    <p className="text-2xl font-bold">SEND MONEY</p>
+                    <p className="mt-2 text-sm">Rs. 400</p>
+                    <p className="mt-3 text-3xl font-bold tracking-wider">{number}</p>
                     <button type="button" onClick={copyNumber}
-                      className="ml-3 border border-[#14251f] px-3 py-1 text-xs">
-                      {copied ? 'Copied ✓' : 'Copy'}
+                      className="mt-4 rounded border border-white px-6 py-2 text-sm text-white">
+                      {copied ? 'Copied ✓' : 'Copy Number'}
                     </button>
-                  </p>
+                  </div>
                   <input className={input} placeholder="Transaction ID"
                     value={txnId} onChange={(e) => setTxnId(e.target.value)} />
                   <button
-                    className="mt-6 bg-[#14251f] px-8 py-4 text-[10px] uppercase tracking-[0.2em] text-white"
+                    className="mt-6 w-full rounded-lg bg-green-700 px-8 py-4 text-sm font-bold uppercase text-white"
                     onClick={placeOrder}
                   >
                     Submit Order
