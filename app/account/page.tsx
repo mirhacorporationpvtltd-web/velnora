@@ -105,7 +105,7 @@ export default function AccountPage() {
             <input className={input} type="password" placeholder="Password"
               value={password} onChange={(e) => setPassword(e.target.value)} />
             <button className={button} onClick={signIn}>Sign In</button>
-            <button className={button} onClick={signUp}>Create Account</button>
+            <button className={button} onClick={signUp}>Create Account</button><Link href='/reset' className='mt-4 block text-sm underline'>Forgot password?</Link>
           </>
         )}
 
