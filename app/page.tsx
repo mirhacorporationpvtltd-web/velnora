@@ -239,10 +239,6 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <p className="mt-8 text-center text-[10px] leading-6 text-[#85877e]">
-            Publication availability and commercial editions will be confirmed
-            before sales open.
-          </p>
         </div>
       </section>
 
