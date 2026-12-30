@@ -88,7 +88,7 @@ export default function CheckoutPage() {
               {agreed && (
                 <>
                   <div className="mt-6 rounded-lg bg-green-700 p-6 text-center text-white">
-                    <p className="text-2xl font-bold">SEND MONEY</p>
+                    <img src='/easypaisa.png' alt='Easypaisa' className='mx-auto mb-4 h-12 rounded bg-white p-1' /><p className="text-2xl font-bold">Send money to this Easypaisa number</p>
                     <p className="mt-2 text-sm">Rs. 400</p>
                     <p className="mt-3 text-3xl font-bold tracking-wider">{number}</p>
                     <button type="button" onClick={copyNumber}
