@@ -51,10 +51,10 @@ export default function Home() {
           </div>
 
           <a
-            href="#collection"
+            href='/checkout'
             className="border border-[#14251f] px-5 py-3 text-[10px] font-semibold uppercase tracking-[0.16em] transition hover:bg-[#14251f] hover:text-white"
           >
-            Explore Books
+            Buy Now
           </a>
         </nav>
       </header>
@@ -83,7 +83,7 @@ export default function Home() {
               perspectives that challenge the way you see the world.
             </p>
 
-            <div className="mt-10 flex flex-wrap items-center gap-5">
+            <div className="mt-10 flex flex-wrap items-center gap-5"><a href='/checkout' style={{ color: '#ffffff' }} className='rounded bg-green-700 px-8 py-4 text-sm font-bold uppercase'>Buy Now - Rs. 400</a>
               <a
                 href="#collection"
                 className="bg-[#d5bc8d] px-8 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#14251f] transition hover:bg-[#ead9b7]"

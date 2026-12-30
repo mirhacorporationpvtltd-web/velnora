@@ -9,7 +9,7 @@ const EASYPAISA_NUMBER = '03151957421';
 
 export default function CheckoutPage() {
   const [signedIn, setSignedIn] = useState(false);
-  const [method, setMethod] = useState('jazzcash');
+  const [method, setMethod] = useState('easypaisa');
   const [txnId, setTxnId] = useState('');
   const [agreed, setAgreed] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -72,10 +72,7 @@ export default function CheckoutPage() {
             </Link>
           ) : (
             <>
-              <select className={input} value={method} onChange={(e) => setMethod(e.target.value)}>
-                <option value="jazzcash">JazzCash</option>
-                <option value="easypaisa">Easypaisa</option>
-              </select>
+              <p className={input}>Payment by Easypaisa only</p>
 
               <label className="mt-6 flex gap-3 text-sm">
                 <input type="checkbox" checked={agreed}
