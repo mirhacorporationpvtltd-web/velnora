@@ -34,13 +34,13 @@ export default function AccountPage() {
   async function signUp() {
 if (!/^03[0-9]{9}$/.test(email.trim())) { setMessage('Enter phone number like 03XXXXXXXXX'); return; }
     setMessage('Please wait...');
-    const { error } = await createClient().auth.signUp({ email: toEmail(email), password });
+    const { error } = await createClient().auth.signUp({ email: toEmail(email), password }); if (!error) window.location.assign('/checkout');
     setMessage(error ? error.message : '');
   }
 
   async function signIn() {
     setMessage('Please wait...');
-    const { error } = await createClient().auth.signInWithPassword({ email: toEmail(email), password });
+    const { error } = await createClient().auth.signInWithPassword({ email: toEmail(email), password }); if (!error) window.location.assign('/checkout');
     setMessage(error ? error.message : '');
   }
 
