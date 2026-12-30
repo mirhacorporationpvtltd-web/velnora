@@ -87,16 +87,7 @@ export default function CheckoutPage() {
 
               {agreed && (
                 <>
-                  <div className="mt-6 rounded-lg bg-green-700 p-6 text-center text-white">
-                    <img src='/easypaisa.png' alt='Easypaisa' className='mx-auto mb-4 h-12 rounded bg-white p-1' /><p className="text-2xl font-bold">Pay to Easypaisa Till Number</p>
-                    <p className="mt-2 text-sm">Rs. 400</p>
-                    <p className="mt-3 text-3xl font-bold tracking-wider">{number}</p><p className='mt-1 text-sm'>Merchant name: E-commerce</p>
-                    <button type="button" onClick={copyNumber}
-                      className="mt-4 rounded border border-white px-6 py-2 text-sm text-white">
-                      {copied ? 'Copied ✓' : 'Copy Till Number'}
-                    </button>
-                  </div>
-                  <input className={input} placeholder="Transaction ID"
+                  <div className='mt-6 rounded-lg bg-green-700 p-4 text-center text-white'><p className='text-xl font-bold'>Pay Rs. 400 with Easypaisa</p><p className='mt-2 text-sm'>Till ID se pay karein, ya QR scanner download karke scan karein.</p><p className='mt-4 text-sm'>Till ID</p><p className='text-3xl font-bold tracking-wider'>{number}</p><button type='button' onClick={copyNumber} className='mt-2 rounded border border-white px-6 py-2 text-sm'>{copied ? 'Copied' : 'Copy Till ID'}</button><img src='/easypaisa-qr.png' alt='Velnora Easypaisa QR' className='mt-4 w-full rounded' /><a href='/easypaisa-qr.png' download='velnora-easypaisa-qr.png' className='mt-3 inline-block rounded border border-white px-6 py-2 text-sm'>Save / Download QR</a><p className='mt-3 text-xs'>Payment ke waqt app mein naam E-commerce bhi nazar aa sakta hai. Till ID zaroor check karein.</p></div><input className={input} placeholder="Transaction ID"
                     value={txnId} onChange={(e) => setTxnId(e.target.value)} />
                   <button
                     className="mt-6 w-full rounded-lg bg-green-700 px-8 py-4 text-sm font-bold uppercase text-white"
