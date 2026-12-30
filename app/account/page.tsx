@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { createClient } from '../../lib/supabase';
 
+const toEmail = (v: string) => v.includes('@') ? v.trim() : v.trim() + '@velnora-vfd7.netlify.app';
 type Order = { id: string; txn_id: string; status: string };
 
 export default function AccountPage() {
@@ -31,14 +32,15 @@ export default function AccountPage() {
   }, [userEmail]);
 
   async function signUp() {
+if (!/^03[0-9]{9}$/.test(email.trim())) { setMessage('Enter phone number like 03XXXXXXXXX'); return; }
     setMessage('Please wait...');
-    const { error } = await createClient().auth.signUp({ email, password });
+    const { error } = await createClient().auth.signUp({ email: toEmail(email), password });
     setMessage(error ? error.message : '');
   }
 
   async function signIn() {
     setMessage('Please wait...');
-    const { error } = await createClient().auth.signInWithPassword({ email, password });
+    const { error } = await createClient().auth.signInWithPassword({ email: toEmail(email), password });
     setMessage(error ? error.message : '');
   }
 
@@ -75,7 +77,7 @@ export default function AccountPage() {
 
         {userEmail ? (
           <>
-            <p className="mt-8 text-sm">Signed in as {userEmail}</p>
+            <p className="mt-8 text-sm">Signed in as {userEmail.split('@')[0]}</p>
 
             <h2 className="mt-8 font-serif text-2xl">Your Orders</h2>
             {orders.length === 0 && <p className="mt-3 text-sm">No orders yet.</p>}
@@ -100,12 +102,12 @@ export default function AccountPage() {
           </>
         ) : (
           <>
-            <input className={input} type="email" placeholder="Email"
+            <input className={input} type='text' placeholder='Phone number (03XXXXXXXXX)'
               value={email} onChange={(e) => setEmail(e.target.value)} />
             <input className={input} type="password" placeholder="Password"
               value={password} onChange={(e) => setPassword(e.target.value)} />
             <button className={button} onClick={signIn}>Sign In</button>
-            <button className={button} onClick={signUp}>Create Account</button><Link href='/reset' className='mt-4 block text-sm underline'>Forgot password?</Link>
+            <button className={button} onClick={signUp}>Create Account</button><Link href='/reset' className='mt-4 block text-sm underline'>Forgot password? (email accounts only)</Link>
           </>
         )}
 
