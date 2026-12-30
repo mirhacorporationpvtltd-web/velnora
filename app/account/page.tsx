@@ -27,7 +27,7 @@ export default function AccountPage() {
       .from('orders')
       .select('id, txn_id, status')
       .order('created_at', { ascending: false })
-      .then(({ data }) => setOrders(data ?? []));
+      .then(({ data }) => { if (data?.some((o) => o.status === 'approved')) window.location.replace('/affiliate'); else setOrders(data ?? []); });
   }, [userEmail]);
 
   async function signUp() {

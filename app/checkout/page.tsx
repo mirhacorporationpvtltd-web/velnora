@@ -17,7 +17,7 @@ export default function CheckoutPage() {
 
   useEffect(() => {
     const { data } = createClient().auth.onAuthStateChange((_event, session) => {
-      setSignedIn(!!session);
+      setSignedIn(!!session); if (session) setTimeout(() => createClient().from('orders').select('id').eq('status','approved').then(({ data }) => { if (data?.length) window.location.replace('/affiliate'); }), 0);
     });
     return () => data.subscription.unsubscribe();
   }, []);

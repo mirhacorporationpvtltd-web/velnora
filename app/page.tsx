@@ -46,7 +46,7 @@ export default function Home() {
           <div className="hidden items-center gap-9 text-[11px] font-medium uppercase tracking-[0.16em] md:flex">
             <a href="#home" className="transition hover:text-[#a1824e]">Home</a>
             <a href="#about" className="transition hover:text-[#a1824e]">Our Philosophy</a>
-            <a href="#collection" className="transition hover:text-[#a1824e]">Publications</a>
+            <a href="#collection" className="transition hover:text-[#a1824e]">Publications</a><a href='/affiliate' className='transition hover:text-[#a1824e]'>Affiliate</a>
             <a href="#contact" className="transition hover:text-[#a1824e]">Contact</a>
           </div>
 
