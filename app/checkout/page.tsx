@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react';
 import { createClient } from '../../lib/supabase';
 
 const JAZZCASH_NUMBER = '03151957421';
-const EASYPAISA_NUMBER = '03151957421';
+const EASYPAISA_NUMBER = '991458595';
 
 export default function CheckoutPage() {
   const [signedIn, setSignedIn] = useState(false);
@@ -88,12 +88,12 @@ export default function CheckoutPage() {
               {agreed && (
                 <>
                   <div className="mt-6 rounded-lg bg-green-700 p-6 text-center text-white">
-                    <img src='/easypaisa.png' alt='Easypaisa' className='mx-auto mb-4 h-12 rounded bg-white p-1' /><p className="text-2xl font-bold">Send money to this Easypaisa number</p>
+                    <img src='/easypaisa.png' alt='Easypaisa' className='mx-auto mb-4 h-12 rounded bg-white p-1' /><p className="text-2xl font-bold">Pay to Easypaisa Till Number</p>
                     <p className="mt-2 text-sm">Rs. 400</p>
-                    <p className="mt-3 text-3xl font-bold tracking-wider">{number}</p>
+                    <p className="mt-3 text-3xl font-bold tracking-wider">{number}</p><p className='mt-1 text-sm'>Merchant name: E-commerce</p>
                     <button type="button" onClick={copyNumber}
                       className="mt-4 rounded border border-white px-6 py-2 text-sm text-white">
-                      {copied ? 'Copied ✓' : 'Copy Number'}
+                      {copied ? 'Copied ✓' : 'Copy Till Number'}
                     </button>
                   </div>
                   <input className={input} placeholder="Transaction ID"
