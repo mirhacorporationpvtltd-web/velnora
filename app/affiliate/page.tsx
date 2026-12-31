@@ -62,7 +62,8 @@ export default function AffiliatePage() {
           <Link href="/account" className="mt-8 block underline">Sign in first →</Link>
         ) : (
           <>
-            {bought && (
+            {!bought && (<p className='mt-8'>Affiliate dashboard payment approve hone ke baad khulega. <Link href='/checkout' className='underline'>Buy Now</Link></p>)}
+{bought && (
               <div className="mt-8">
                 <h2 className="font-serif text-2xl">Your Books</h2>
                 <button className={button} onClick={() => download('taqat.pdf')}>
@@ -74,7 +75,7 @@ export default function AffiliatePage() {
               </div>
             )}
 
-            {stats && (
+            {bought && stats && (
               <div className="mt-8">
                 <p className="text-sm">Share your link and earn Rs. 130 per sale.</p>
                 <p className="mt-3 break-all border border-[#d7d0c2] p-4 text-sm">{link}</p>
