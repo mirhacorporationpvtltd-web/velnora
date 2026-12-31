@@ -61,7 +61,7 @@ export default function AdminOrdersPage() {
         {orders.map((order) => (
           <div key={order.id} className="border-b border-[#d7d0c2] py-4 text-sm">
             {order.email} | {order.txn_id} | <strong>{order.status}</strong>
-            {order.status === 'pending' && (<button className={button} onClick={async () => { if (!window.confirm('Did you receive Rs. 400 with ID ' + order.txn_id + ' ?')) return; const { error } = await createClient().rpc('admin_add_payments', { items: [{ txn_id: order.txn_id, amount: 400 }] }); if (error) setMessage(error.message); else await load(); }}>Approve</button>)} {order.status === 'pending' && (
+            {order.status === 'pending' && (<button className={button} onClick={async () => { if (!window.confirm('Did you receive Rs. 150 with ID ' + order.txn_id + ' ?')) return; const { error } = await createClient().rpc('admin_add_payments', { items: [{ txn_id: order.txn_id, amount: 150 }] }); if (error) setMessage(error.message); else await load(); }}>Approve</button>)} {order.status === 'pending' && (
               <button className={button} onClick={() => setStatus(order, 'rejected')}>
                 Reject
               </button>

@@ -41,7 +41,7 @@ export default function CartPage() {
         <div className="mt-8 border border-[#d7d0c2] p-8">
           <h2 className="font-serif text-2xl">Velnora Bundle</h2>
           <p className="mt-2 text-sm text-[#68736b]">TAQAT + THE PRINCE</p>
-          <p className="mt-4 font-serif text-2xl text-[#9c8050]">Rs. 400</p>
+          <p className="mt-4 font-serif text-2xl text-[#9c8050]">Rs. 150</p>
 
           {inCart ? (
             <>

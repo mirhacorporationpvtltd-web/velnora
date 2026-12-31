@@ -83,7 +83,7 @@ export default function Home() {
               perspectives that challenge the way you see the world.
             </p>
 
-            <div className="mt-10 flex flex-wrap items-center gap-5"><a href='/checkout' style={{ color: '#ffffff' }} className='rounded bg-green-700 px-8 py-4 text-sm font-bold uppercase'>Buy Now - Rs. 400</a>
+            <div className="mt-10 flex flex-wrap items-center gap-5"><a href='/checkout' style={{ color: '#ffffff' }} className='rounded bg-green-700 px-8 py-4 text-sm font-bold uppercase'>Buy Now - Rs. 150</a>
               <a
                 href="#collection"
                 className="bg-[#d5bc8d] px-8 py-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#14251f] transition hover:bg-[#ead9b7]"

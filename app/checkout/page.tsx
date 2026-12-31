@@ -64,7 +64,7 @@ export default function CheckoutPage() {
 
         <div className="mt-8 border border-[#d7d0c2] p-8">
           <p className="text-sm text-[#68736b]">TAQAT + THE PRINCE (PDF)</p>
-          <p className="mt-3 font-serif text-3xl text-[#9c8050]">Total: Rs. 400</p>
+          <p className="mt-3 font-serif text-3xl text-[#9c8050]">Total: Rs. 150</p>
 
           {!signedIn ? (
             <Link href="/account" className="mt-8 block text-sm underline">
@@ -79,15 +79,15 @@ export default function CheckoutPage() {
                   onChange={(e) => setAgreed(e.target.checked)} />
                 <span>
                   I agree: I am buying these book PDFs (TAQAT + THE PRINCE) from
-                  Velnora for Rs. 400 of my own free will. No refunds after approval.
+                  Velnora for Rs. 150 of my own free will. No refunds after approval.
                   <br />
-                  Main apni marzi se Velnora se ye book PDFs Rs. 400 mein khareed raha/rahi hoon. Approve hone ke baad refund nahi hoga.
+                  Main apni marzi se Velnora se ye book PDFs Rs. 150 mein khareed raha/rahi hoon. Approve hone ke baad refund nahi hoga.
                 </span>
               </label>
 
               {agreed && (
                 <>
-                  <div className='mt-6 rounded-lg bg-green-700 p-4 text-center text-white'><p className='text-xl font-bold'>Pay Rs. 400 with Easypaisa</p><p className='mt-2 text-sm'>Till ID se pay karein, ya QR scanner download karke scan karein.</p><p className='mt-4 text-sm'>Till ID</p><p className='text-3xl font-bold tracking-wider'>{number}</p><button type='button' onClick={copyNumber} className='mt-2 rounded border border-white px-6 py-2 text-sm'>{copied ? 'Copied' : 'Copy Till ID'}</button><img src='/easypaisa-qr.png' alt='Velnora Easypaisa QR' className='mt-4 w-full rounded' /><a href='/easypaisa-qr.png' download='velnora-easypaisa-qr.png' className='mt-3 inline-block rounded border border-white px-6 py-2 text-sm'>Save / Download QR</a><p className='mt-3 text-xs'>Easypaisa merchant name: E-commerce. Payment karte waqt yahi naam nazar aayega, ye Velnora ka hi account hai.</p></div><input className={input} placeholder="Transaction ID"
+                  <div className='mt-6 rounded-lg bg-green-700 p-4 text-center text-white'><p className='text-xl font-bold'>Pay Rs. 150 with Easypaisa</p><p className='mt-2 text-sm'>Till ID se pay karein, ya QR scanner download karke scan karein.</p><p className='mt-4 text-sm'>Till ID</p><p className='text-3xl font-bold tracking-wider'>{number}</p><button type='button' onClick={copyNumber} className='mt-2 rounded border border-white px-6 py-2 text-sm'>{copied ? 'Copied' : 'Copy Till ID'}</button><img src='/easypaisa-qr.png' alt='Velnora Easypaisa QR' className='mt-4 w-full rounded' /><a href='/easypaisa-qr.png' download='velnora-easypaisa-qr.png' className='mt-3 inline-block rounded border border-white px-6 py-2 text-sm'>Save / Download QR</a><p className='mt-3 text-xs'>Easypaisa merchant name: E-commerce. Payment karte waqt yahi naam nazar aayega, ye Velnora ka hi account hai.</p></div><input className={input} placeholder="Transaction ID"
                     value={txnId} onChange={(e) => setTxnId(e.target.value)} />
                   <button
                     className="mt-6 w-full rounded-lg bg-green-700 px-8 py-4 text-sm font-bold uppercase text-white"

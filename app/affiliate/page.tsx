@@ -74,7 +74,7 @@ export default function AffiliatePage() {
 
             {stats && (
               <div className="mt-8">
-                <p className="text-sm">Share your link and earn Rs. 200 per sale (up to 10).</p>
+                <p className="text-sm">Share your link and earn Rs. 130 per sale.</p>
                 <p className="mt-3 break-all border border-[#d7d0c2] p-4 text-sm">{link}</p>
                 <button className={button} onClick={() => copy(link)}>Copy Link</button>
                 <p className="mt-6">Successful sales: {stats.sales}</p>

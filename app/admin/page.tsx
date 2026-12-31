@@ -16,7 +16,7 @@ export default function AdminPage() {
       if (!line.trim()) return;
       const parts = line.trim().split(/[\s,;]+/);
       const id = parts[0].toUpperCase();
-      const amount = Number(parts[1] ?? 400);
+      const amount = Number(parts[1] ?? 150);
       if (parts.length <= 2 && /^[A-Z0-9]{6,30}$/.test(id) &&
           Number.isInteger(amount) && amount > 0) {
         items.push({ txn_id: id, amount });
@@ -47,7 +47,7 @@ export default function AdminPage() {
         </Link>
         <h1 className="mt-8 font-serif text-4xl">Admin: Payments</h1>
         <p className="mt-4 text-sm text-[#68736b]">
-          One Transaction ID per line (Rs. 400 each). Paste only money you received.
+          One Transaction ID per line (Rs. 150 each). Paste only money you received.
         </p>
         <textarea
           className="mt-4 h-64 w-full border border-[#d7d0c2] bg-white p-4 font-mono text-sm"
