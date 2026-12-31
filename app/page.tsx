@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import { CurrentYear } from "./current-year";
+import BuyerRedirect from './buyer-redirect';
 const books = [
   {
     number: "01",
@@ -26,6 +27,7 @@ const books = [
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#f6f3ed] text-[#17231f]">
+<BuyerRedirect />
       {/* Announcement */}
       <div className="bg-[#14251f] px-4 py-2 text-center text-[10px] tracking-[0.22em] text-[#d9c49a]">
         A NEW PERSPECTIVE ON KNOWLEDGE & CULTURE
