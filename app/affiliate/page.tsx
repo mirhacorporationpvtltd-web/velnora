@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { createClient } from '../../lib/supabase';
+import WhatsAppCard from './whatsapp';
 
 type Stats = { code: string; pending: number; sales: number; earned: number; paid: number };
 
@@ -55,6 +56,7 @@ export default function AffiliatePage() {
       <div className="mx-auto max-w-md">
         <Link href="/" className="text-[10px] uppercase tracking-[0.2em]">← Back to Home</Link>
         <h1 className="mt-8 font-serif text-4xl">Affiliate Dashboard</h1>
+<WhatsAppCard />
 
         {!signedIn ? (
           <Link href="/account" className="mt-8 block underline">Sign in first →</Link>
